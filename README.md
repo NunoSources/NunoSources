@@ -1,11 +1,3 @@
-# <p align="center">Hi, my name is Nuno :wave:</p>
-
-<div align="center">
-  <img src="https://cdn.dribbble.com/users/2401141/screenshots/5487982/developers-gif-showcase.gif" width="600" height="300"/>
-</div>
-
-------------------
-
 ### :hammer_and_wrench: Languages and Tools :
 
 <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
